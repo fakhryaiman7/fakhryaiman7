@@ -1,8 +1,8 @@
-# Hi, I'm Fakhry Aiman 👋
+<p align="center">
+  <img src="./assets/hero-3d.webp" alt="Fakhry Aiman — Full-Stack Developer & E-Commerce Architect" width="100%" />
+</p>
 
-**Full-Stack Developer & E-Commerce Architect** based in Egypt — building fast, conversion-focused web platforms with **Next.js, TypeScript, Supabase & Cloudflare Workers**, alongside **Python security & OSINT tooling**.
-
-<p align="left">
+<p align="center">
   <a href="https://portfolio-chi-ten-ejp2exb2sw.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20Site-0f172a?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="mailto:fakhryaiman27@gmail.com"><img src="https://img.shields.io/badge/Email-fakhryaiman27%40gmail.com-2563eb?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Status-Open%20to%20Work-10b981?style=flat-square" alt="Open to Work">
@@ -71,6 +71,18 @@ Public repositories you can explore, fork, and run:
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+### 3D Contribution Graph
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+    <img alt="3D GitHub Contribution Graph" src="./profile-3d-contrib/profile-night-view.svg" width="100%" />
+  </picture>
+</p>
 
 ---
 
